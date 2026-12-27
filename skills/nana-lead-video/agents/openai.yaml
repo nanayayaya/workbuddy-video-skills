@@ -1,0 +1,5 @@
+interface:
+  display_name: "Nana 爆款获客视频生成 2.1"
+  short_description: "用蝉镜数字人和配音，实拍匹配与 AI Packing 横竖屏适配"
+  default_prompt: "使用 $nana-lead-video 把我的文案做成行业获客视频。先核实产品和素材，数字人和配音只用蝉镜，上传或付费之前先说明并等我确认。"
+  default_prompt: "调用 $nana-lead-video，用这份脚本和素材做一条数字人口播获客视频。请自行分析受众、卖点和转化目标，匹配真实素材，按实际画幅设计分镜和 AI Packing 动效。优先复用同稿底片，新增付费生成前先确认。不加 BGM。审片返修后交付成片、字幕和工程。"
